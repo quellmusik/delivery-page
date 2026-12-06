@@ -1,0 +1,11 @@
+{
+  "client_name": "Acme Studio",
+  "project_name": "Signal studies",
+  "delivery_date": "2026-12-05",
+  "email": "studio@example.com",
+  "videos": [
+    {"title": "Flux", "filename": "flux.mp4", "aspect_ratio": "9:16", "notes": "A warm copper loop for the vertical campaign opener."},
+    {"title": "Phase", "filename": "phase.mp4", "aspect_ratio": "1:1", "notes": "The square feed cut, in a cool periwinkle palette."},
+    {"title": "Orbit", "filename": "orbit.mp4", "aspect_ratio": "9:16", "notes": "A slower-looking, sculptural finish in soft chartreuse."}
+  ]
+}
